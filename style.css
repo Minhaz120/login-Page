@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.login{
+    /* border: 1px solid; */
+    width: 470px;
+    height: 415px;
+    margin: 100px auto;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 5px 5px 25px 1px grey;
+    padding-top: 50px;
+    position: relative;
+}
+form{
+    padding:0 50px;
+}
+form>input{
+    width: 100%;
+    margin: 15px 0;
+    padding: 15px;
+    font-size: 20px;
+    border: 1px solid grey;
+    outline: none;
+
+}
+button{
+    background-color: skyblue;
+    padding: 15px 0;
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+    font-size: 20px;
+    font-weight: 500;
+    color: white;
+    text-transform: uppercase;
+}
+p{
+    background-color: rgb(179, 179, 179);
+    padding: 15px;
+    height: 50px;
+    width: 100%;
+    bottom: 0;
+    position: absolute;
+}
